@@ -1,6 +1,7 @@
 require('dotenv').config();
 const express=require('express'),http=require('http'),cors=require('cors'),helmet=require('helmet'),mongoose=require('mongoose'),bcrypt=require('bcryptjs'),jwt=require('jsonwebtoken'),rateLimit=require('express-rate-limit');
 const {Server}=require('socket.io');
+mongoose.set('toJSON',{virtuals:true});
 const app=express(),server=http.createServer(app);
 const origins=(process.env.CLIENT_ORIGIN||'http://localhost:4000').split(',').map(x=>x.trim());
 const corsOrigin=(origin,cb)=>!origin||origins.includes(origin)?cb(null,true):cb(new Error('Origin not allowed'));
