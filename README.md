@@ -17,3 +17,35 @@ Never commit `.env`. Restrict Atlas network access to your backend and use HTTPS
 
 ## Included
 JWT registration/login, user profile, project creation/edit/delete, adding existing users by email, task creation/edit/delete, assignment, priorities, deadlines, Kanban drag-and-drop, task comments, notifications, project-room Socket.IO updates and responsive layouts.
+
+------------
+
+TaskFlow – Project Management Tool
+
+🚀 Live Demo: https://task-flow-0fxm.onrender.com
+
+💻 GitHub Repository: https://github.com/Barren142/Task-Flow
+
+TaskFlow is a modern project management platform that helps users organize projects, manage tasks, track progress, and collaborate with team members.
+
+Features
+
+- User Registration and Login
+- Project Management
+- Task Creation and Management
+- Task Status Tracking
+- Team Collaboration
+- Real-time Updates
+
+Tech Stack
+
+- HTML, CSS, JavaScript
+- Node.js and Express.js
+- MongoDB Atlas
+- JWT Authentication
+- Socket.IO
+
+Deployment
+
+- Backend & Frontend: Render
+- Database: MongoDB Atlas
